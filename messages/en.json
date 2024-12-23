@@ -11,8 +11,8 @@
         "label": "Home",
         "title": "{name}'s Portfolio",
         "description": "Portfolio website showcasing my work as a {role}",
-        "headline": "Design engineer and builder",
-        "subline": "I'm Selene, a design engineer at FLY, where I craft intuitive user experiences. After hours, I build my own projects."
+        "headline": "Machine Learning Engineer",
+        "subline": "I'm Ridwan, a Machine Learning Engineer at Copilot ID, where I develop intuitive machine learning models. In my free time, I enjoy building my own projects."
     },
     "about": {
         "label": "About",
@@ -40,7 +40,7 @@
         "studies": {
             "title": "Studies",
             "institutions": {
-                "University of Jakarta": {
+                "University of Technology Yogyakarta": {
                     "description": "Studied software engineering."
                 },
                 "Build the Future": {
