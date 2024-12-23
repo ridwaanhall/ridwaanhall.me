@@ -15,7 +15,7 @@ const person = {
 const newsletter = {
     display: true,
     title: <>Subscribe to {person.firstName}'s Newsletter</>,
-    description: <>I occasionally write about design, technology, and share thoughts on the intersection of creativity and engineering.</>
+    description: <>I occasionally write about machine learning, technology, and share thoughts on the intersection of creativity and engineering.</>
 }
 
 const social = [
@@ -48,7 +48,7 @@ const home = {
     title: `${person.name}'s Portfolio`,
     description: `Portfolio website showcasing my work as a ${person.role}`,
     headline: <>Machine Learning Engineer</>,
-    subline: <>I'm Ridwan, a ML engineer at <InlineCode>Copilot ID</InlineCode>, where I craft intuitive<br/> user experiences. After hours, I build my own projects.</>
+    subline: <>I'm Ridwan, a ML engineer at <InlineCode>Copilot ID</InlineCode>, where I develop intuitive<br/> machine learning models. In my free time, I enjoy building my own projects.</>
 }
 
 const about = {
@@ -69,7 +69,7 @@ const about = {
     intro: {
         display: true,
         title: 'Introduction',
-        description: <>Ridwan is a Jakarta-based design engineer with a passion for transforming complex challenges into simple, elegant design solutions. Her work spans digital interfaces, interactive experiences, and the convergence of design and technology.</>
+        description: <>Ridwan is a Yogyakarta-based Machine Learning Engineer with a passion for AI and web development. His work includes developing machine learning models and integrating them into web applications to enhance user experiences and optimize processes.</>
     },
     work: {
         display: true, // set to false to hide this section
@@ -77,16 +77,16 @@ const about = {
         experiences: [
             {
                 company: 'Copilot ID',
-                timeframe: '2022 - Present',
+                timeframe: '2023 - Present',
                 role: 'Founder and CEO',
                 achievements: [
-                    <>Redesigned the UI/UX for the Copilot ID platform, resulting in a 20% increase in user engagement and 30% faster load times.</>,
-                    <>Spearheaded the integration of AI tools into design workflows, enabling designers to iterate 50% faster.</>
+                    <>Created and integrated AI, web, and other technologies to enhance overall productivity.</>,
+                    <>Collaborative Python Innovations and Learning for Optimal Technologies.</>
                 ],
                 images: [ // optional: leave the array empty if you don't want to display images
                     {
                         src: '/images/projects/project-01/cover-01.jpg',
-                        alt: 'Once UI Project',
+                        alt: 'Copilot ID Project',
                         width: 16,
                         height: 9
                     }
@@ -109,12 +109,12 @@ const about = {
         title: 'Studies',
         institutions: [
             {
-                name: 'University of Jakarta',
-                description: <>Studied software engineering.</>,
+                name: 'University of Technology Yogyakarta',
+                description: <>Studied computer science.</>,
             },
             {
-                name: 'Build the Future',
-                description: <>Studied online marketing and personal branding.</>,
+                name: 'Islamic Boarding School of Al-Mukmin Ngruki',
+                description: <>Studied islamic religion and others.</>,
             }
         ]
     },
@@ -123,8 +123,8 @@ const about = {
         title: 'Technical skills',
         skills: [
             {
-                title: 'Figma',
-                description: <>Able to prototype in Figma with Once UI with unnatural speed.</>,
+                title: 'PyTorch',
+                description: <>Able to prototype in Figma with Copilot ID with unnatural speed.</>,
                 // optional: leave the array empty if you don't want to display images
                 images: [
                     {
@@ -142,8 +142,8 @@ const about = {
                 ]
             },
             {
-                title: 'Next.js',
-                description: <>Building next gen apps with Next.js + Once UI + Supabase.</>,
+                title: 'Django',
+                description: <>Building next gen apps with Django + Copilot ID + Supabase.</>,
                 // optional: leave the array empty if you don't want to display images
                 images: [
                     {
