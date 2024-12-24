@@ -6,7 +6,7 @@ const person = {
     get name() {
         return `${this.firstName} ${this.lastName}`;
     },
-    role:      'Machine Learning Engineer',
+    role:      'ML Engineer',
     avatar:    '/images/avatar.jpg',
     location:  'Asia/Jakarta',        // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
     languages: ['English', 'Bahasa']  // optional: Leave the array empty if you don't want to display languages
@@ -32,9 +32,9 @@ const social = [
         link: 'https://www.linkedin.com/in/ridwaanhall/',
     },
     {
-        name: 'X',
-        icon: 'x',
-        link: '',
+        name: 'Medium',
+        icon: 'medium',
+        link: 'https://medium.com/@ridwaanhall',
     },
     {
         name: 'Email',
@@ -47,7 +47,7 @@ const home = {
     label: 'Home',
     title: `${person.name}'s Portfolio`,
     description: `Portfolio website showcasing my work as a ${person.role}`,
-    headline: <>Machine Learning Engineer</>,
+    headline: <>ML Engineer</>,
     subline: <>I'm Ridwan, a ML engineer at <InlineCode>Copilot ID</InlineCode>, where I develop intuitive<br/> machine learning models. In my free time, I enjoy building my own projects.</>
 }
 
@@ -69,7 +69,7 @@ const about = {
     intro: {
         display: true,
         title: 'Introduction',
-        description: <>Ridwan is a Yogyakarta-based Machine Learning Engineer with a passion for AI and web development. His work includes developing machine learning models and integrating them into web applications to enhance user experiences and optimize processes.</>
+        description: <>Ridwan is a Yogyakarta-based ML Engineer with a passion for AI and web development. His work includes developing machine learning models and integrating them into web applications to enhance user experiences and optimize processes.</>
     },
     work: {
         display: true, // set to false to hide this section
@@ -77,7 +77,7 @@ const about = {
         experiences: [
             {
                 company: 'Copilot ID',
-                timeframe: '2023 - Present',
+                timeframe: 'Jan 2023 - Present',
                 role: 'Founder and CEO',
                 achievements: [
                     <>Created and integrated AI, web, and other technologies to enhance overall productivity.</>,
@@ -93,12 +93,12 @@ const about = {
                 ]
             },
             {
-                company: 'Creativ3',
-                timeframe: '2018 - 2022',
-                role: 'Lead Designer',
+                company: 'GAOTek Inc.',
+                timeframe: 'Feb 2024 - May 2024',
+                role: 'Asst. Squad Leader, Web Dev Interns',
                 achievements: [
-                    <>Developed a design system that unified the brand across multiple platforms, improving design consistency by 40%.</>,
-                    <>Led a cross-functional team to launch a new product line, contributing to a 15% increase in overall company revenue.</>
+                    <>Mentored 100+ interns, maintained 7+ project tracking sheets, facilitated daily meetings, and managed 120+ IMC groups for consistent follow-up and support.</>,
+                    <>Collaborated in weekly meetings, enhanced skills in Google tools, and provided daily reports for a month.</>,
                 ],
                 images: [ ]
             }
@@ -124,7 +124,7 @@ const about = {
         skills: [
             {
                 title: 'PyTorch',
-                description: <>Able to prototype in Figma with Copilot ID with unnatural speed.</>,
+                description: <>Able to build and train deep learning models with</>,
                 // optional: leave the array empty if you don't want to display images
                 images: [
                     {
@@ -143,7 +143,7 @@ const about = {
             },
             {
                 title: 'Django',
-                description: <>Building next gen apps with Django + Copilot ID + Supabase.</>,
+                description: <>Proficient in building robust web applications using Django framework.</>,
                 // optional: leave the array empty if you don't want to display images
                 images: [
                     {
