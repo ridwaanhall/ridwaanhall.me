@@ -41,10 +41,10 @@
             "title": "Studies",
             "institutions": {
                 "University of Technology Yogyakarta": {
-                    "description": "Studied software engineering."
+                    "description": "Studied computer science."
                 },
-                "Build the Future": {
-                    "description": "Studied online marketing and personal branding."
+                "Islamic Boarding School of Al-Mukmin": {
+                    "description": "Studied islamic religion and others."
                 }
             }
         },
