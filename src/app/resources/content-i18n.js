@@ -108,8 +108,8 @@ const createI18nContent = (t) => {
                     description: <>{t(`about.studies.institutions.University of Technology Yogyakarta.description`)}</>,
                 },
                 {
-                    name: 'Build the Future',
-                    description: <>{t("about.studies.institutions.Build the Future.description")}</>,
+                    name: 'Islamic Boarding School of Al-Mukmin',
+                    description: <>{t("about.studies.institutions.Islamic Boarding School of Al-Mukmin.description")}</>,
                 }
             ]
         },
