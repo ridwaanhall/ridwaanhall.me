@@ -1,4 +1,4 @@
-# **Build your portfolio with Once UI's Magic Portfolio**
+# **Ridwan Halim's portfolio with Once UI's Magic Portfolio**
 
 View the [ridwaanhall.me](https://ridwaanhall.me).
 
