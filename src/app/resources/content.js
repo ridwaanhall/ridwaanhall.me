@@ -6,7 +6,7 @@ const person = {
     get name() {
         return `${this.firstName} ${this.lastName}`;
     },
-    role:      'ML Engineer',
+    role:      'Machine Learning Operations',
     avatar:    '/images/avatar.jpg',
     location:  'Asia/Jakarta',        // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
     languages: ['English', 'Bahasa']  // optional: Leave the array empty if you don't want to display languages
@@ -47,8 +47,8 @@ const home = {
     label: 'Home',
     title: `${person.name}'s Portfolio`,
     description: `Portfolio website showcasing my work as a ${person.role}`,
-    headline: <>ML Engineer</>,
-    subline: <>I'm Ridwan, a ML engineer at <InlineCode>Copilot ID</InlineCode>, where I develop intuitive<br/> machine learning models. In my free time, I enjoy building my own projects.</>
+    headline: <>Machine Learning Operations</>,
+    subline: <>I'm Ridwan, a Machine Learning Operations at <InlineCode>Copilot ID</InlineCode>, where I develop intuitive<br/> machine learning models. In my free time, I enjoy building my own projects.</>
 }
 
 const about = {
@@ -69,7 +69,7 @@ const about = {
     intro: {
         display: true,
         title: 'Introduction',
-        description: <>Ridwan is a Yogyakarta-based ML Engineer with a passion for AI and web development. His work includes developing machine learning models and integrating them into web applications to enhance user experiences and optimize processes.</>
+        description: <>Ridwan is a Yogyakarta-based Machine Learning Operations with a passion for AI and web development. His work includes developing machine learning models and integrating them into web applications to enhance user experiences and optimize processes.</>
     },
     work: {
         display: true, // set to false to hide this section
