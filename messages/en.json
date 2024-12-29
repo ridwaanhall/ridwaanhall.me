@@ -1,6 +1,6 @@
 {
     "person": {
-        "role": "Design Engineer"
+        "role": "Machine Learning Operations"
     },
     "newsletter": {
         "title": "Subscribe to {firstName}'s Newsletter",
@@ -11,8 +11,8 @@
         "label": "Home",
         "title": "{name}'s Portfolio",
         "description": "Portfolio website showcasing my work as a {role}",
-        "headline": "Machine Learning Engineer",
-        "subline": "I'm Ridwan, a Machine Learning Engineer at Copilot ID, where I develop intuitive machine learning models. In my free time, I enjoy building my own projects."
+        "headline": "Machine Learning Operations",
+        "subline": "I'm Ridwan, a Machine Learning Operations at Copilot ID, where I develop intuitive machine learning models. In my free time, I enjoy building my own projects."
     },
     "about": {
         "label": "About",
@@ -20,14 +20,14 @@
         "description": "Meet {name}, {role} from {location}",
         "intro": {
             "title": "Introduction",
-            "description": "Selene is a Jakarta-based design engineer with a passion for transforming complex challenges into simple, elegant design solutions. Her work spans digital interfaces, interactive experiences, and the convergence of design and technology."
+            "description": "Selene is a Jakarta-based Machine Learning Operations with a passion for transforming complex challenges into simple, elegant design solutions. Her work spans digital interfaces, interactive experiences, and the convergence of design and technology."
         },
         "work": {
             "title": "Work Experience",
             "experiences": {
                 "FLY": {
                     "timeframe": "2022 - Present",
-                    "role": "Senior Design Engineer",
+                    "role": "Senior Machine Learning Operations",
                     "achievements": "Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user engagement and 30% faster load times.;Spearheaded the integration of AI tools into design workflows, enabling designers to iterate 50% faster."
                 },
                 "Creativ3": {
@@ -62,7 +62,7 @@
     },
     "blog": {
         "label": "Blog",
-        "title": "Writing about design and tech...",
+        "title": "Writing about AI and tech...",
         "description": "Read what {name} has been up to recently"
     },
     "work": {
