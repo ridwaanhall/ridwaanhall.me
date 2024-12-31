@@ -31,11 +31,11 @@ const social = [
         icon: 'linkedin',
         link: 'https://www.linkedin.com/in/ridwaanhall/',
     },
-    {
-        name: 'Medium',
-        icon: 'medium',
-        link: 'https://medium.com/@ridwaanhall',
-    },
+    // {
+    //     name: 'Medium',
+    //     icon: 'medium',
+    //     link: 'https://medium.com/@ridwaanhall',
+    // },
     {
         name: 'Email',
         icon: 'email',
@@ -167,7 +167,7 @@ const blog = {
 }
 
 const work = {
-    label: 'Work',
+    label: 'Projects',
     title: 'My projects',
     description: `Design and dev projects by ${person.name}`
     // Create new project pages by adding a new .mdx file to app/blog/posts
