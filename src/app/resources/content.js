@@ -181,7 +181,7 @@ const gallery = {
     // Images from https://pexels.com
     images: [
         { 
-            src: '/images/gallery/img-01.jpg', 
+            src: '/images/gallery/img-01.png', 
             alt: '12/03/2024 05:24 AM',
             orientation: 'vertical' // horizontal, vertical
         },
