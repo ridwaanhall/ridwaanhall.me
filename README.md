@@ -2,7 +2,7 @@
 
 View the [ridwaanhall.me](https://ridwaanhall.me).
 
-![ridwaanhall about page](public/images/page-about.png)
+![ridwaanhall about page](public/images/cover.png)
 
 # **Features**
 
