@@ -10,7 +10,7 @@
     "home": {
         "label": "Home",
         "title": "{name}'s Portfolio",
-        "description": "Portfolio website showcasing my work as a {role}",
+        "description": "Welcome to my portfolio, where I showcase my expertise in {role}. Explore the Home, About, Projects, Blog, and Gallery sections to discover my skills and accomplishments.",
         "headline": "Machine Learning Operations",
         "subline": "I'm Ridwan, a Machine Learning Operations at Copilot ID, where I develop intuitive machine learning models. In my free time, I enjoy building my own projects."
     },

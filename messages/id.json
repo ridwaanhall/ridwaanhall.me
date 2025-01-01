@@ -10,7 +10,7 @@
     "home": {
         "label": "Beranda",
         "title": "Portofolio {name}",
-        "description": "Situs portofolio yang menampilkan pekerjaan saya sebagai {role}",
+        "description": "Selamat datang di portofolio saya, tempat saya memamerkan keahlian dalam {role}. Jelajahi bagian Home, About, Projects, Blog, dan Gallery untuk menemukan keterampilan dan pencapaian saya.",
         "headline": "Machine Learning Operations",
         "subline": "Saya Ridwan, seorang Machine Learning Operations di Copilot ID, di mana saya mengembangkan model machine learning yang intuitif. Di waktu luang saya, saya menikmati membangun proyek pribadi saya."
     },

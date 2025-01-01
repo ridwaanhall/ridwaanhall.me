@@ -46,7 +46,7 @@ const social = [
 const home = {
     label: 'Home',
     title: `${person.name}'s Portfolio`,
-    description: `Portfolio website showcasing my work as a ${person.role}`,
+    description: `Welcome to my portfolio, where I showcase my expertise in ${person.role}. Explore the Home, About, Projects, Blog, and Gallery sections to discover my skills and accomplishments.`,
     headline: <>Machine Learning Operations</>,
     subline: <>I'm Ridwan, a Machine Learning Operations at <InlineCode>Copilot ID</InlineCode>, where I develop intuitive<br/> machine learning models. In my free time, I enjoy building my own projects.</>
 }
