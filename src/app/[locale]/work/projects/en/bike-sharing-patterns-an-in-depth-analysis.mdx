@@ -1,0 +1,98 @@
+---
+title: "Bike Sharing Patterns: An In-Depth Analysis"
+publishedAt: "2024-11-16"
+summary: "Analyzes how weather affects bike rentals and compares trends between weekdays and weekends/holidays."
+images:
+  - "/images/projects/bike-sharing-streamlit.png"
+  - "/images/projects/bike-sharing-notebook.png"
+team:
+  - name: "Ridwan Halim"
+    role: "MLOps"
+    avatar: "/images/avatar.jpg"
+    linkedIn: "https://www.linkedin.com/in/ridwaanhall/"
+---
+
+[Streamlit App](https://ridwaanhall-bike-sharing-analytics.streamlit.app/) || [Repository](https://github.com/ridwaanhall/dicoding-bike-sharing-analysis)
+
+## Project Description
+
+This project explores the relationship between weather conditions and the total bike rentals. It also examines how bike rental trends differ between working days and weekends/holidays.
+
+## Dataset Description
+
+I am using the [Bike Sharing Dataset](https://github.com/ridwaanhall/dicoding-bike-sharing-analysis/tree/main/data) for this analysis.
+
+## Installation Instructions
+
+1. Clone the project repository:
+
+    <CodeBlock className="my-24"
+        compact
+        codeInstances={[
+            {
+                code: 'git clone https://github.com/ridwaanhall/dicoding-bike-sharing-analysis',
+                label: 'sh',
+                language: 'tsx'
+            },
+        ]}
+        copyButton
+    />
+
+2. Create a virtual environment:
+
+    <CodeBlock className="my-24"
+        compact
+        codeInstances={[
+            {
+                code: 'python -m venv venv',
+                label: 'sh',
+                language: 'bash'
+            },
+        ]}
+        copyButton
+    />
+
+    or you can use
+
+    <CodeBlock className="my-24"
+        compact
+        codeInstances={[
+            {
+                code: 'virtualenv venv',
+                label: 'sh',
+                language: 'bash'
+            },
+        ]}
+        copyButton
+    />
+
+3. Activate the virtual environment and install the dependencies:
+
+    <CodeBlock className="my-24"
+        compact
+        codeInstances={[
+            {
+                code: 'venv\Scripts\activate\npip install -r requirements.txt',
+                label: 'sh',
+                language: 'bash'
+            },
+        ]}
+        copyButton
+    />
+
+## Usage Instructions
+
+- To use this project, refer to the documentation in `notebook.ipynb`.
+- To run the Streamlit dashboard, execute the following command:
+
+    <CodeBlock className="my-24"
+        compact
+        codeInstances={[
+            {
+                code: 'streamlit run dashboard/dashboard.py',
+                label: 'sh',
+                language: 'tsx'
+            },
+        ]}
+        copyButton
+    />

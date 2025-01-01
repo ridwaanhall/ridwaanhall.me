@@ -1,0 +1,98 @@
+---
+title: "Pola Berbagi Sepeda: Analisis Mendalam"
+publishedAt: "2024-11-16"
+summary: "Menganalisis bagaimana cuaca memengaruhi penyewaan sepeda dan membandingkan tren antara hari kerja dan akhir pekan/hari libur."
+images:
+  - "/images/projects/bike-sharing-streamlit.png"
+  - "/images/projects/bike-sharing-notebook.png"
+team:
+  - name: "Ridwan Halim"
+    role: "MLOps"
+    avatar: "/images/avatar.jpg"
+    linkedIn: "https://www.linkedin.com/in/ridwaanhall/"
+---
+
+[Aplikasi Streamlit](https://ridwaanhall-bike-sharing-analytics.streamlit.app/) || [Repositori](https://github.com/ridwaanhall/dicoding-bike-sharing-analysis)
+
+## Deskripsi Proyek
+
+Proyek ini mengeksplorasi hubungan antara kondisi cuaca dan total penyewaan sepeda. Proyek ini juga memeriksa bagaimana tren penyewaan sepeda berbeda antara hari kerja dan akhir pekan/hari libur.
+
+## Deskripsi Dataset
+
+Saya menggunakan [Dataset Berbagi Sepeda](https://github.com/ridwaanhall/dicoding-bike-sharing-analysis/tree/main/data) untuk analisis ini.
+
+## Instruksi Instalasi
+
+1. Clone repositori proyek:
+
+    <CodeBlock className="my-24"
+        compact
+        codeInstances=[
+            {
+                code: 'git clone https://github.com/ridwaanhall/dicoding-bike-sharing-analysis',
+                label: 'sh',
+                language: 'tsx'
+            },
+        ]
+        copyButton
+    />
+
+2. Buat lingkungan virtual:
+
+    <CodeBlock className="my-24"
+        compact
+        codeInstances=[
+            {
+                code: 'python -m venv venv',
+                label: 'sh',
+                language: 'bash'
+            },
+        ]
+        copyButton
+    />
+
+    atau gunakan
+
+    <CodeBlock className="my-24"
+        compact
+        codeInstances=[
+            {
+                code: 'virtualenv venv',
+                label: 'sh',
+                language: 'bash'
+            },
+        ]
+        copyButton
+    />
+
+3. Aktifkan lingkungan virtual dan instal dependensi:
+
+    <CodeBlock className="my-24"
+        compact
+        codeInstances=[
+            {
+                code: 'venv\Scripts\activate\npip install -r requirements.txt',
+                label: 'sh',
+                language: 'bash'
+            },
+        ]
+        copyButton
+    />
+
+## Instruksi Penggunaan
+
+- Untuk menggunakan proyek ini, lihat dokumentasi dalam `notebook.ipynb`.
+- Untuk menjalankan dashboard Streamlit, jalankan perintah berikut:
+
+    <CodeBlock className="my-24"
+        compact
+        codeInstances=[
+            {
+                code: 'streamlit run dashboard/dashboard.py',
+                label: 'sh',
+                language: 'tsx'
+            },
+        ]
+        copyButton
+    />
