@@ -1,78 +1,78 @@
 {
     "person": {
-        "role": "Insinyur Desain"
+        "role": "Machine Learning Operations"
     },
     "newsletter": {
-        "title": "Langganan Buletin {firstName}",
-        "description": "Saya sesekali menulis tentang desain, teknologi, dan berbagi pemikiran tentang persimpangan kreativitas dan rekayasa",
-        "button": "Daftar"
+        "title": "Berlangganan {firstName}'s Newsletter",
+        "description": "Saya sesekali menulis tentang machine learning, teknologi, dan berbagi pemikiran tentang persimpangan kreativitas dan rekayasa.",
+        "button": "Sign up"
     },
     "home": {
         "label": "Beranda",
         "title": "Portofolio {name}",
-        "description": "Situs web portofolio yang menampilkan karya saya sebagai {role}",
-        "headline": "Insinyur desain dan pembangun",
-        "subline": "Saya Selene, seorang insinyur desain di FLY, di mana saya membuat pengalaman pengguna yang intuitif. Setelah jam kerja, saya mengerjakan proyek-proyek pribadi."
+        "description": "Situs portofolio yang menampilkan pekerjaan saya sebagai {role}",
+        "headline": "Machine Learning Operations",
+        "subline": "Saya Ridwan, seorang Machine Learning Operations di Copilot ID, di mana saya mengembangkan model machine learning yang intuitif. Di waktu luang saya, saya menikmati membangun proyek pribadi saya."
     },
     "about": {
         "label": "Tentang",
-        "title": "Tentang Saya",
+        "title": "Tentang saya",
         "description": "Kenali {name}, {role} dari {location}",
         "intro": {
-            "title": "Pengantar",
-            "description": "Selene adalah seorang insinyur desain yang berbasis di Jakarta dengan hasrat untuk mengubah tantangan kompleks menjadi solusi desain yang sederhana dan elegan. Karyanya meliputi antarmuka digital, pengalaman interaktif, dan pertemuan antara desain dan teknologi."
+            "title": "Pengenalan",
+            "description": "Ridwan (ridwaanhall) adalah seorang Machine Learning Operations yang berbasis di Yogyakarta dengan hasrat terhadap AI dan pengembangan web. Pekerjaannya meliputi pengembangan model machine learning dan integrasinya ke dalam aplikasi web untuk meningkatkan pengalaman pengguna dan mengoptimalkan proses."
         },
         "work": {
             "title": "Pengalaman Kerja",
             "experiences": {
-                "FLY": {
-                    "timeframe": "2022 - Sekarang",
-                    "role": "Senior Design Engineer",
-                    "achievements": "Mendesain ulang UI/UX untuk platform FLY, menghasilkan peningkatan keterlibatan pengguna sebesar 20% dan waktu muat lebih cepat sebesar 30%.;Memimpin integrasi alat AI ke dalam alur kerja desain, memungkinkan desainer untuk iterasi 50% lebih cepat."
+                "Copilot ID": {
+                    "timeframe": "Jan 2023 - Sekarang",
+                    "role": "Founder and CEO",
+                    "achievements": "Menciptakan dan mengintegrasikan AI, web, dan teknologi lainnya untuk meningkatkan produktivitas keseluruhan.; Inovasi Python Kolaboratif dan Pembelajaran untuk Teknologi Optimal."
                 },
-                "Creativ3": {
-                    "timeframe": "2018 - 2022",
-                    "role": "Desainer Utama",
-                    "achievements": "Mengembangkan sistem desain yang menyatukan merek di berbagai platform, meningkatkan konsistensi desain sebesar 40%.;Memimpin tim lintas fungsi untuk meluncurkan lini produk baru, berkontribusi pada peningkatan pendapatan perusahaan sebesar 15%."
+                "GAOTek Inc.": {
+                    "timeframe": "Feb 2024 - May 2024",
+                    "role": "Asst. Squad Leader, Web Dev Interns",
+                    "achievements": "Membimbing lebih dari 100+ magang, menjaga lebih dari 7+ lembar pelacakan proyek, memfasilitasi pertemuan harian, dan mengelola lebih dari 120+ grup IMC untuk tindak lanjut dan dukungan yang konsisten.; Berkolaborasi dalam pertemuan mingguan, meningkatkan keterampilan dalam alat Google, dan memberikan laporan harian selama sebulan."
                 }
             }
         },
         "studies": {
-            "title": "Pendidikan",
+            "title": "Studi",
             "institutions": {
                 "University of Technology Yogyakarta": {
-                    "description": "Belajar teknik perangkat lunak."
+                    "description": "Sedang belajar ilmu komputer."
                 },
                 "Islamic Boarding School of Al-Mukmin": {
-                    "description": "Belajar pemasaran online dan personal branding."
+                    "description": "Mempelajari agama dan sains Islam."
                 }
             }
         },
         "technical": {
-            "title": "Kemampuan Teknis",
+            "title": "Keterampilan Teknis",
             "skills": {
-                "Figma": {
-                    "description": "Mampu membuat prototipe di Figma dengan Once UI dengan kecepatan luar biasa."
+                "PyTorch": {
+                    "description": "Mampu membangun dan melatih model deep learning dengan berbagai kerangka kerja seperti TensorFlow, PyTorch, dan Keras."
                 },
-                "Nextjs": {
-                    "description": "Membangun aplikasi generasi berikutnya dengan Next.js + Once UI + Supabase."
+                "Django": {
+                    "description": "Mahir membangun aplikasi web yang andal menggunakan kerangka kerja Django."
                 }
             }
         }
     },
     "blog": {
         "label": "Blog",
-        "title": "Menulis tentang desain dan teknologi...",
-        "description": "Baca apa yang {name} lakukan baru-baru ini"
+        "title": "Menulis tentang AI dan teknologi...",
+        "description": "Baca apa yang telah dilakukan oleh {name} akhir-akhir ini"
     },
     "work": {
-        "label": "Karya",
-        "title": "Proyek Saya",
-        "description": "Proyek desain dan pengembangan oleh {name}"
+        "label": "Proyek",
+        "title": "Proyek saya",
+        "description": "Melatih dan menerapkan model oleh {name}"
     },
     "gallery": {
         "label": "Galeri",
-        "title": "Galeri Foto Saya",
+        "title": "Galeri foto saya",
         "description": "Koleksi foto oleh {name}"
     },
     "projectCard": {

@@ -69,7 +69,7 @@ const about = {
     intro: {
         display: true,
         title: 'Introduction',
-        description: <>Ridwan is a Yogyakarta-based Machine Learning Operations with a passion for AI and web development. His work includes developing machine learning models and integrating them into web applications to enhance user experiences and optimize processes.</>
+        description: <>Ridwan (ridwaanhall) is a Yogyakarta-based Machine Learning Operations with a passion for AI and web development. His work includes developing machine learning models and integrating them into web applications to enhance user experiences and optimize processes.</>
     },
     work: {
         display: true, // set to false to hide this section
@@ -110,35 +110,29 @@ const about = {
         institutions: [
             {
                 name: 'University of Technology Yogyakarta',
-                description: <>Studied computer science.</>,
+                description: <>Studying computer science.</>,
             },
             {
                 name: 'Islamic Boarding School of Al-Mukmin Ngruki',
-                description: <>Studied islamic religion and others.</>,
+                description: <>Studied islamic religion and sciences.</>,
             }
         ]
     },
     technical: {
-        display: false, // set to false to hide this section
+        display: true, // set to false to hide this section
         title: 'Technical skills',
         skills: [
             {
                 title: 'PyTorch',
-                description: <>Able to build and train deep learning models with</>,
+                description: <>Able to build and train deep learning models with various frameworks such as TensorFlow, PyTorch, and Keras.</>,
                 // optional: leave the array empty if you don't want to display images
                 images: [
-                    {
-                        src: '/images/projects/project-01/cover-02.jpg',
-                        alt: 'Project image',
-                        width: 16,
-                        height: 9
-                    },
-                    {
-                        src: '/images/projects/project-01/cover-03.jpg',
-                        alt: 'Project image',
-                        width: 16,
-                        height: 9
-                    },
+                    // {
+                    //     src: '/images/projects/project-01/cover-02.jpg',
+                    //     alt: 'Project image',
+                    //     width: 16,
+                    //     height: 9
+                    // },
                 ]
             },
             {
@@ -146,12 +140,12 @@ const about = {
                 description: <>Proficient in building robust web applications using Django framework.</>,
                 // optional: leave the array empty if you don't want to display images
                 images: [
-                    {
-                        src: '/images/projects/project-01/cover-04.jpg',
-                        alt: 'Project image',
-                        width: 16,
-                        height: 9
-                    },
+                    // {
+                    //     src: '/images/projects/project-01/cover-04.jpg',
+                    //     alt: 'Project image',
+                    //     width: 16,
+                    //     height: 9
+                    // },
                 ]
             }
         ]
@@ -169,7 +163,7 @@ const blog = {
 const work = {
     label: 'Projects',
     title: 'My projects',
-    description: `Design and dev projects by ${person.name}`
+    description: `Train and deploy models by ${person.name}`
     // Create new project pages by adding a new .mdx file to app/blog/posts
     // All projects will be listed on the /home and /work routes
 }
@@ -178,13 +172,12 @@ const gallery = {
     label: 'Gallery',
     title: 'My photo gallery',
     description: `A photo collection by ${person.name}`,
-    // Images from https://pexels.com
     images: [
-        { 
-            src: '/images/gallery/img-01.png', 
-            alt: '12/03/2024 05:24 AM',
-            orientation: 'vertical' // horizontal, vertical
-        },
+        // { 
+        //     src: '/images/gallery/img-01.png', 
+        //     alt: '12/03/2024 05:24 AM',
+        //     orientation: 'vertical' // horizontal, vertical
+        // },
     ]
 }
 

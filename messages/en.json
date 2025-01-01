@@ -4,7 +4,7 @@
     },
     "newsletter": {
         "title": "Subscribe to {firstName}'s Newsletter",
-        "description": "I occasionally write about design, technology, and share thoughts on the intersection of creativity and engineering",
+        "description": "I occasionally write about machine learning, technology, and share thoughts on the intersection of creativity and engineering.",
         "button": "Sign up"
     },
     "home": {
@@ -20,20 +20,20 @@
         "description": "Meet {name}, {role} from {location}",
         "intro": {
             "title": "Introduction",
-            "description": "Selene is a Jakarta-based Machine Learning Operations with a passion for transforming complex challenges into simple, elegant design solutions. Her work spans digital interfaces, interactive experiences, and the convergence of design and technology."
+            "description": "Ridwan (ridwaanhall) is a Yogyakarta-based Machine Learning Operations with a passion for AI and web development. His work includes developing machine learning models and integrating them into web applications to enhance user experiences and optimize processes."
         },
         "work": {
             "title": "Work Experience",
             "experiences": {
-                "FLY": {
-                    "timeframe": "2022 - Present",
-                    "role": "Senior Machine Learning Operations",
-                    "achievements": "Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user engagement and 30% faster load times.;Spearheaded the integration of AI tools into design workflows, enabling designers to iterate 50% faster."
+                "Copilot ID": {
+                    "timeframe": "Jan 2023 - Present",
+                    "role": "Founder and CEO",
+                    "achievements": "Created and integrated AI, web, and other technologies to enhance overall productivity.;Collaborative Python Innovations and Learning for Optimal Technologies."
                 },
-                "Creativ3": {
-                    "timeframe": "2018 - 2022",
-                    "role": "Lead Designer",
-                    "achievements": "Developed a design system that unified the brand across multiple platforms, improving design consistency by 40%.;Led a cross-functional team to launch a new product line, contributing to a 15% increase in overall company revenue."
+                "GAOTek Inc.": {
+                    "timeframe": "Feb 2024 - May 2024",
+                    "role": "Asst. Squad Leader, Web Dev Interns",
+                    "achievements": "Mentored 100+ interns, maintained 7+ project tracking sheets, facilitated daily meetings, and managed 120+ IMC groups for consistent follow-up and support.;Collaborated in weekly meetings, enhanced skills in Google tools, and provided daily reports for a month."
                 }
             }
         },
@@ -41,21 +41,21 @@
             "title": "Studies",
             "institutions": {
                 "University of Technology Yogyakarta": {
-                    "description": "Studied computer science."
+                    "description": "Studying computer science."
                 },
                 "Islamic Boarding School of Al-Mukmin": {
-                    "description": "Studied islamic religion and others."
+                    "description": "Studied islamic religion and sciences."
                 }
             }
         },
         "technical": {
             "title": "Technical skills",
             "skills": {
-                "Figma": {
-                    "description": "Able to prototype in Figma with Once UI with unnatural speed."
+                "PyTorch": {
+                    "description": "Able to build and train deep learning models with various frameworks such as TensorFlow, PyTorch, and Keras."
                 },
-                "Nextjs": {
-                    "description": "Building next gen apps with Next.js + Once UI + Supabase."
+                "Django": {
+                    "description": "Proficient in building robust web applications using Django framework."
                 }
             }
         }
@@ -66,9 +66,9 @@
         "description": "Read what {name} has been up to recently"
     },
     "work": {
-        "label": "Work",
+        "label": "Projects",
         "title": "My projects",
-        "description": "Design and dev projects by {name}"
+        "description": "Train and deploy models by {name}"
     },
     "gallery": {
         "label": "Gallery",
