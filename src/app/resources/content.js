@@ -93,7 +93,7 @@ const about = {
                 ]
             },
             {
-                company: 'GAOTek Inc.',
+                company: 'GAOTek Inc',
                 timeframe: 'Feb 2024 - May 2024',
                 role: 'Asst. Squad Leader, Web Dev Interns',
                 achievements: [
