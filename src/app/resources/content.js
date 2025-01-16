@@ -64,7 +64,7 @@ const about = {
     },
     calendar: {
         display: true,
-        link: 'https://https://cal.com/ridwaanhall'
+        link: 'https://cal.com/ridwaanhall'
     },
     intro: {
         display: true,
