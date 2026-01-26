@@ -15,6 +15,7 @@ import { getMessages, getTranslations, unstable_setRequestLocale } from 'next-in
 import { routing } from "@/i18n/routing";
 import { renderContent } from "@/app/resources";
 import { Background, Flex } from "@/once-ui/components";
+import { headers } from 'next/headers';
 
 export async function generateMetadata(
 	{ params: { locale }}: { params: { locale: string }}
@@ -22,11 +23,23 @@ export async function generateMetadata(
 
 	const t = await getTranslations();
 	const { person, home } = renderContent(t);
+	
+	const headersList = headers()
+	const host = headersList.get('host') || ''
+	
+	// Block indexing for v2.ridwaanhall.com
+	const isV2Domain = host.includes('v2.ridwaanhall.com')
+	
+	// Set canonical URL to main domain
+	const canonicalURL = `https://${baseURL}/${locale}`
 
 	return {
 		metadataBase: new URL(`https://${baseURL}/${locale}`),
 		title: home.title,
 		description: home.description,
+		alternates: {
+			canonical: canonicalURL,
+		},
 		openGraph: {
 			title: `${person.firstName}'s Portfolio`,
 			description: 'Portfolio website showcasing my work.',
@@ -35,7 +48,15 @@ export async function generateMetadata(
 			locale: 'en_US',
 			type: 'website',
 		},
-		robots: {
+		robots: isV2Domain ? {
+			index: false,
+			follow: false,
+			nocache: true,
+			googleBot: {
+				index: false,
+				follow: false,
+			},
+		} : {
 			index: true,
 			follow: true,
 			googleBot: {

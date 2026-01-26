@@ -21,7 +21,8 @@ type Metadata = {
 
 function getMDXFiles(dir: string) {
     if (!fs.existsSync(dir)) {
-        throw new Error(`Directory not found: ${dir}`);
+        console.warn(`Directory not found: ${dir}`);
+        return [];
     }
 
     return fs.readdirSync(dir).filter((file) => path.extname(file) === '.mdx');
@@ -63,6 +64,18 @@ function getMDXData(dir: string) {
 }
 
 export function getPosts(customPath = ['', '', '', '']) {
-    const postsDir = path.join(process.cwd(), ...customPath);
+    let postsDir = path.join(process.cwd(), ...customPath);
+    
+    // If the directory doesn't exist with process.cwd(), try alternative resolutions
+    if (!fs.existsSync(postsDir)) {
+        // Try resolving from __dirname (this file's location: src/app/utils/)
+        // Go up to project root: ../../../ then apply customPath
+        const projectRoot = path.resolve(__dirname, '../../..');
+        postsDir = path.join(projectRoot, ...customPath);
+        
+        console.warn(`Original path not found: ${path.join(process.cwd(), ...customPath)}`);
+        console.warn(`Trying alternative: ${postsDir}`);
+    }
+    
     return getMDXData(postsDir);
 }
